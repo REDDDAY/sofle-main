@@ -17,7 +17,7 @@
 */
 
 #pragma once
-#include "config_common.h"
+#include "config_common.h" //dont know about this
 
 // USB Device descriptor parameter
 #define VENDOR_ID       0xFC32
